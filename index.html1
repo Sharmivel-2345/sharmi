@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Box</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .search-box {
+            padding: 12px;
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            padding: 12px 20px;
+            margin-left: 5px;
+            cursor: pointer;
+        }
+
+        #result {
+            margin-top: 30px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Search Box</h2>
+
+    <input 
+        type="text" 
+        id="searchInput" 
+        class="search-box"
+        placeholder="Enter something..."
+    >
+
+    <button onclick="searchData()">Search</button>
+
+    <div id="result"></div>
+
+    <script>
+        function searchData() {
+            let input = document.getElementById("searchInput").value;
+
+            document.getElementById("result").innerHTML =
+                "You entered: " + input;
+
+            console.log("User entered:", input);
+        }
+    </script>
+
+</body>
+</html>
